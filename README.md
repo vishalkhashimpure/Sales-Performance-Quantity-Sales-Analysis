@@ -38,6 +38,9 @@ Developed an interactive Excel dashboard featuring:
 
 The dashboard includes charts for regional sales, city-wise performance, monthly trends, product quantity, salesperson performance, customer segments, and profitability, along with interactive slicers.
 
+<img width="1877" height="917" alt="A  Sales Dataset" src="https://github.com/user-attachments/assets/f36c8e9b-ed82-4880-939a-5c3a67527ebe" />
+
+
 ## Key Insights
 - Total sales reached approximately ₹3.28 crore.
 - Total profit was approximately ₹98.58 lakh.
