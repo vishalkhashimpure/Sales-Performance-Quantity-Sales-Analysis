@@ -1,0 +1,51 @@
+25 Pivot Table / Dashboard Questions
+
+1	Total Sales by Region
+2	Total Profit by Product Category
+3	Average Customer Rating by Region
+4	Units Sold by Salesperson
+5	Monthly Sales Trend
+6	Quarterly Profit Trend
+7	Top 10 Products by Sales
+8	Sales by Payment Method
+9	Sales by Channel
+10	Return Rate by Product Category
+11	Average Discount by Category
+12	State-wise Sales
+13	City-wise Profit
+14	Customer Segment vs Sales
+15	Region vs Returned Orders
+16	Average Delivery Days by Channel
+17	Units Sold by Month and Category
+18	Profit Margin by Salesperson
+19	Highest Sales Region each Year
+20	Category contribution %
+21	Interactive dashboard with slicers
+22	Top 5 Salespersons
+23	Bottom 5 Products by Profit
+24	Sales vs Profit scatter summary
+25	KPIs: Total Sales, Profit, Units, Avg Rating
+
+
+20 Formula Questions	
+
+1	Calculate SalesAmount from Units, Price and Discount
+2	Calculate Profit
+3	Calculate Profit Margin %
+4	Find Average Unit Price
+5	Highest Sales
+6	Lowest Sales
+7	Count Returned Orders
+8	Count Missing Ratings
+9	IF: High/Low Sales (>50000)
+10	Nested IF for Rating
+11	VLOOKUP/XLOOKUP Product
+12	INDEX-MATCH Salesperson
+13	SUMIFS by Region
+14	COUNTIFS Returned in Region
+15	AVERAGEIFS Rating by Category
+16	TEXT Month from Date
+17	YEAR from Date
+18	RANK Products by Sales
+19	Remove Extra Spaces using TRIM
+20	Handle Missing Values using IFERROR/IF
